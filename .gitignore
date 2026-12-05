@@ -7,3 +7,5 @@ GUI/lstm_model.keras
 /Simple/models/absa_checkpoints
 Simple/models/lstm_model.keras
 
+/Simple/absa_hotels/checkpoints_markers_rdrop
+/Simple/absa_hotels/checkpoints_og_bert
