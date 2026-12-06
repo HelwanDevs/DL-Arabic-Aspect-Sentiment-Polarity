@@ -5,7 +5,7 @@ import tensorflow as tf
 class BaselineModel:
     LABELS = {0: "Negative", 1: "Positive"}
 
-    def __init__(self, model_path: str = "lstm_model.keras"):
+    def __init__(self, model_path: str = "../Simple/models/lstm_model.keras"):
         self.model = tf.keras.models.load_model(model_path)
 
     def predict(self, review: str, aspect: str = "") -> dict:

@@ -14,11 +14,12 @@ from PySide6.QtWidgets import (
 from PySide6.QtCore import Qt, QSize, QTimer
 from PySide6.QtGui import QIcon, QFont, QColor, QPixmap
 from datetime import datetime
-import baseline ,advanced
+import baseline ,advanced, hotel_models
 
 POLARITY_STYLES = {
     "Positive": ("😊", "#2ecc71"),
     "Negative": ("😠", "#e74c3c"),
+    "Neutral": ("😐", "#f39c12"),
 }
 
 class ResultCard(QFrame):
@@ -194,7 +195,7 @@ class NLPReviewAnalyzer(QMainWindow):
         selector_layout.addWidget(model_label)
         
         self.model_selector = QComboBox()
-        self.model_selector.addItems(["LSTM", "BERT"])
+        self.model_selector.addItems(["LSTM", "BERT", "BERT (OG)", "BERT (R-Drop)"])
         self.model_selector.setMinimumWidth(200)
         selector_layout.addWidget(self.model_selector)
         
@@ -274,6 +275,10 @@ class NLPReviewAnalyzer(QMainWindow):
                 self.models[model_name] = baseline.BaselineModel()
             elif model_name == "BERT":
                 self.models[model_name] = advanced.AdvancedModel()
+            elif model_name == "BERT (OG)":
+                self.models[model_name] = hotel_models.HotelOGModel()
+            elif model_name == "BERT (R-Drop)":
+                self.models[model_name] = hotel_models.HotelRDropModel()
         return self.models[model_name]
 
     def on_analyze_clicked(self):

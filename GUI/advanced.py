@@ -25,7 +25,7 @@ class BERTPairClassifier(nn.Module):
 class AdvancedModel:
     LABELS = {0: "Negative", 1: "Positive"}
 
-    def __init__(self, checkpoint_dir: str = "absa_checkpoints"):
+    def __init__(self, checkpoint_dir: str = "../Simple/models/absa_checkpoints"):
         self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
         checkpoint_path = Path(checkpoint_dir)
