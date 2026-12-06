@@ -260,6 +260,7 @@ class NLPReviewAnalyzer(QMainWindow):
         self.prob_rows = {
             "Positive": ProbabilityRow("Positive", "#2ecc71"),
             "Negative": ProbabilityRow("Negative", "#e74c3c"),
+            "Neutral": ProbabilityRow("Neutral", "#f39c12"),
         }
         for row in self.prob_rows.values():
             probs_layout.addWidget(row)
