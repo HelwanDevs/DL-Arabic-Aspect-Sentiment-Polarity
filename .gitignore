@@ -1,4 +1,5 @@
 /GUI/__pycache__
-GUI/absa_checkpoints-20261129T134613Z-1-001.zip
-/GUI/absa_checkpoints
-GUI/lstm_model.keras
+/Simple/absa_hotels/checkpoints_og_bert
+/Simple/absa_hotels/checkpoints_rdrop
+/Simple/models/absa_checkpoints
+Simple/models/lstm_model.keras
