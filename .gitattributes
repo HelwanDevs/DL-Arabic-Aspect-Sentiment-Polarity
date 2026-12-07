@@ -1,4 +1,4 @@
 *.b linguist-detectable=false
-Simple/data/** linguist-detectable=false
+Simple/absa_hotels/data/** linguist-detectable=false
 *.csv linguist-detectable=false
 *.ipynb linguist-language=Jupyter\ Notebook
