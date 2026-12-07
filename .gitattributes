@@ -1,5 +1,7 @@
+*.B linguist-detectable=false
 *.b linguist-detectable=false
-Simple/absa_hotels/data/** linguist-detectable=false
+*.A linguist-detectable=false
+*.gold linguist-detectable=false
+Simple/absa_hotels/data/** linguist-vendored
 *.csv linguist-detectable=false
 *.xlsx linguist-detectable=false
-*.ipynb linguist-language=Jupyter\ Notebook
