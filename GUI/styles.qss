@@ -1,0 +1,208 @@
+/* AI Comment Analyzer - Stylesheet */
+
+/* Main Application */
+QMainWindow {
+    background-color: #1a1a1c;
+}
+
+/* General Labels */
+QLabel {
+    color: #ffffff;
+    background-color: transparent;
+}
+
+/* Text Input */
+QTextEdit {
+    background-color: #242427;
+    color: #ffffff;
+    border: 2px solid #333335;
+    border-radius: 8px;
+    padding: 12px;
+    font-family: "Segoe UI";
+    font-size: 11px;
+}
+
+QTextEdit:focus {
+    border: 2px solid #0196da;
+    background-color: #1a1a1c;
+}
+
+QTextEdit::placeholder {
+    color: #666666;
+}
+
+/* Combo Box */
+QComboBox {
+    background-color: #242427;
+    color: #ffffff;
+    border: 2px solid #333335;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-family: "Segoe UI";
+    font-size: 10px;
+    outline: none;
+}
+
+QComboBox:focus {
+    border: 2px solid #0196da;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 24px;
+    background-color: transparent;
+}
+
+QComboBox::down-arrow {
+    image: url(resource:///images/down_arrow.png);
+    width: 12px;
+    height: 12px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #242427;
+    color: #ffffff;
+    selection-background-color: #0196da;
+    border: 1px solid #333335;
+}
+
+QComboBox QAbstractItemView::item {
+    padding: 6px 12px;
+}
+
+QComboBox QAbstractItemView::item:selected {
+    background-color: #0196da;
+    color: #ffffff;
+}
+
+/* Buttons */
+QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, 
+                                stop:0 #0196da, 
+                                stop:1 #0177b8);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 24px;
+    font-family: "Segoe UI";
+    font-size: 11px;
+    font-weight: bold;
+    outline: none;
+}
+
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, 
+                                stop:0 #02a8e8, 
+                                stop:1 #0189cc);
+}
+
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, 
+                                stop:0 #0177b8, 
+                                stop:1 #015a99);
+}
+
+QPushButton:disabled {
+    background-color: #444444;
+    color: #888888;
+}
+
+/* Frames and Cards */
+QFrame {
+    background-color: #242427;
+    border: 1px solid #333335;
+    border-radius: 8px;
+}
+
+/* Scrollbars */
+QScrollBar:vertical {
+    background-color: #1a1a1c;
+    width: 12px;
+    border: none;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #444444;
+    border-radius: 6px;
+    min-height: 20px;
+    margin: 2px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #0196da;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    border: none;
+    background: none;
+}
+
+QScrollBar:horizontal {
+    background-color: #1a1a1c;
+    height: 12px;
+    border: none;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #444444;
+    border-radius: 6px;
+    min-width: 20px;
+    margin: 2px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #0196da;
+}
+
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal {
+    border: none;
+    background: none;
+}
+
+/* Tooltip */
+QToolTip {
+    background-color: #333335;
+    color: #ffffff;
+    border: 1px solid #0196da;
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-family: "Segoe UI";
+    font-size: 10px;
+}
+
+/* Menu */
+QMenuBar {
+    background-color: #1a1a1c;
+    color: #ffffff;
+    border-bottom: 1px solid #333335;
+}
+
+QMenuBar::item:selected {
+    background-color: #0196da;
+}
+
+QMenu {
+    background-color: #242427;
+    color: #ffffff;
+    border: 1px solid #333335;
+    border-radius: 4px;
+}
+
+QMenu::item:selected {
+    background-color: #0196da;
+    color: #ffffff;
+}
+
+QMenu::separator {
+    background-color: #333335;
+    height: 1px;
+}
+
+/* Status Bar */
+QStatusBar {
+    background-color: #242427;
+    color: #888888;
+    border-top: 1px solid #333335;
+}
